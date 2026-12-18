@@ -174,3 +174,19 @@ footer { text-align: center; padding: 1.5rem; color: var(--muted); border-top: 1
 .proj .links { margin: 1rem 0 0.6rem; }
 .year { display: inline-block; font-size: 0.8rem; font-weight: 700; padding: 2px 12px; border-radius: 999px; background: var(--accent); color: var(--accent-text); }
 .timeline .item + .item { margin-top: 1.4rem; }
+
+/* PROFESSIONAL POLISH */
+.hero { max-width: 960px; }
+body { background-image: radial-gradient(900px 400px at 85% -5%, color-mix(in srgb, var(--accent) 14%, transparent), transparent); background-repeat: no-repeat; }
+.badge { align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; margin-bottom: 1rem; border: 1px solid var(--border); border-radius: 999px; background: var(--card); color: var(--muted); font-size: 0.88rem; }
+.badge i { width: 8px; height: 8px; border-radius: 50%; background: var(--pass); }
+.hero .lead { max-width: 680px; margin: 0.9rem 0 0; }
+.hero .cta { margin-top: 1.8rem; }
+.highlights { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 1rem; margin-top: 2.5rem; }
+.highlights div { border-left: 3px solid var(--accent); padding: 0.3rem 0 0.3rem 0.9rem; }
+.highlights b { display: block; }
+.highlights small { color: var(--muted); }
+.about-text p + p { margin-top: 1rem; }
+.about-text { color: var(--muted); }
+.card, .proj, .facts { transition: box-shadow 0.2s, transform 0.2s; }
+.card:hover, .proj:hover { box-shadow: 0 8px 24px rgba(20, 30, 60, 0.08); transform: translateY(-2px); }
