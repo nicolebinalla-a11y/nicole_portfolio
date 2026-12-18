@@ -22,7 +22,7 @@ themeBtn.addEventListener("click", () => {
 });
 
 // Typing effect
-const words = ["& Software Tester", "| Bug Hunter", "| Detail-Oriented"];
+const words = ["& Software Tester", "| Detail-Oriented", "| Backend Developer"];
 const typingEl = document.getElementById("typing");
 let w = 0, c = 0, deleting = false;
 function type() {
