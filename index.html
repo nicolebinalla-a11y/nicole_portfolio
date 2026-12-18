@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nicole D. Binalla | QA Tester Portfolio</title>
+  <meta name="description" content="Portfolio of Nicole D. Binalla, Computer Science student and QA tester working on the Everystory website." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="nav">
+    <a href="#home" class="logo">NB<span>.</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+    <nav id="navLinks">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#project">Projects</a>
+      <a href="#samples">QA Samples</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-btn" id="themeBtn" aria-label="Toggle dark mode">🌙</button>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <p class="eyebrow">Hello, I'm</p>
+    <h1>Nicole D. Binalla</h1>
+    <h2>Aspiring QA Tester <span class="typing" id="typing"></span></h2>
+    <p class="lead">
+      4th-year BS Computer Science student who loves finding bugs before users do,
+      and making sure software works the way it should.
+    </p>
+    <div class="cta">
+      <a href="#contact" class="btn primary">Contact Me</a>
+      <a href="#project" class="btn">View My Projects</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <h3 class="title">About Me</h3>
+    <div class="about-grid">
+      <p>
+        I'm a 21-year-old Computer Science student at
+        <strong>Sorsogon State University – Bulan Campus</strong>. I focus on
+        Quality Assurance: reviewing features, writing test cases, reporting
+        bugs clearly, and verifying fixes so the final product is reliable and
+        easy to use.
+      </p>
+      <ul class="facts">
+        <li><b>Age:</b> 21</li>
+        <li><b>Role:</b> QA Tester</li>
+        <li><b>Projects:</b> Everstory, Schedify</li>
+        <li><b>Location:</b> Bulan, Sorsogon, Philippines</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section alt">
+    <h3 class="title">QA Skills</h3>
+    <div class="cards">
+      <div class="card"><h4>Manual Testing</h4><p>Functional, regression, smoke, and exploratory testing.</p></div>
+      <div class="card"><h4>Test Documentation</h4><p>Test plans, test cases, and test scenarios.</p></div>
+      <div class="card"><h4>Bug Reporting</h4><p>Clear steps to reproduce, expected vs. actual results, severity.</p></div>
+      <div class="card"><h4>UI &amp; Usability</h4><p>Checking layout, responsiveness, and user flow on different devices.</p></div>
+      <div class="card"><h4>Cross-Browser Testing</h4><p>Chrome, Edge, Firefox, and mobile browsers.</p></div>
+      <div class="card"><h4>Tools</h4><p>Browser DevTools, Google Sheets/Excel, GitHub, VS Code. <em>(edit to add yours)</em></p></div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="project" class="section">
+    <h3 class="title">Projects</h3>
+
+    <div class="proj-list">
+      <article class="proj">
+        <span class="year">4th Year</span>
+        <h4>Everstory: Your Personal Diary</h4>
+        <p>
+          Everstory is a private diary app for your memories, built with my team
+          for our Computer Science course. I worked as the QA tester, checking
+          each feature before release.
+        </p>
+        <ul>
+          <li>Wrote test cases for pages and features</li>
+          <li>Ran functional and regression tests after updates</li>
+          <li>Logged bugs with clear steps and severity, then re-tested fixes</li>
+          <li>Checked the site on different browsers and screen sizes</li>
+        </ul>
+        <p class="links">
+          <a class="btn primary small" target="_blank" rel="noopener" href="https://everstory-5.onrender.com/">Visit Live Site</a>
+        </p>
+        <p class="note">The site is hosted on a free plan, so the first load may take up to a minute.</p>
+      </article>
+
+      <article class="proj">
+        <span class="year">3rd Year</span>
+        <h4>Schedify</h4>
+        <p>
+          Schedify is an Android app I built during my third year of college.
+          <strong>My role:</strong> Developer (Backend).
+        </p>
+        <p class="app-meta">Platform: Android &middot; File type: APK</p>
+        <p class="links">
+          <a class="btn primary small" target="_blank" rel="noopener"
+             href="https://drive.google.com/file/d/1jVaL82VlVszLqb0GPVLzrdOoOniYgFwc/view">Download Schedify APK</a>
+        </p>
+        <p class="note">Android may ask you to allow installs from unknown sources. Only install apps from people you trust.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- QA SAMPLES -->
+  <section id="samples" class="section alt">
+    <h3 class="title">QA Work Samples</h3>
+    <p class="sub">Example documents showing how I write test cases and bug reports. Replace them with your own real ones.</p>
+
+    <div class="tabs">
+      <button class="tab active" data-tab="tc">Test Cases</button>
+      <button class="tab" data-tab="bug">Bug Report</button>
+    </div>
+
+    <div class="tab-panel active" id="tc">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>ID</th><th>Feature</th><th>Steps</th><th>Expected Result</th><th>Status</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>TC-001</td><td>Login</td><td>Enter valid email and password, click Login</td><td>User is redirected to the home page</td><td><span class="pill pass">Pass</span></td></tr>
+            <tr><td>TC-002</td><td>Login</td><td>Enter wrong password, click Login</td><td>Error message is shown, no access</td><td><span class="pill pass">Pass</span></td></tr>
+            <tr><td>TC-003</td><td>Post a Story</td><td>Leave the title empty, click Publish</td><td>Validation message asks for a title</td><td><span class="pill fail">Fail</span></td></tr>
+            <tr><td>TC-004</td><td>Responsive Layout</td><td>Open the home page at 375px width</td><td>No horizontal scrolling, menu is usable</td><td><span class="pill pass">Pass</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="tab-panel" id="bug">
+      <div class="bug">
+        <div class="bug-head">
+          <strong>BUG-003: Story can be published without a title</strong>
+          <span class="pill fail">High</span>
+        </div>
+        <dl>
+          <dt>Environment</dt><dd>Chrome (latest), Windows 11</dd>
+          <dt>Steps to Reproduce</dt>
+          <dd>
+            <ol>
+              <li>Log in and open "Post a Story".</li>
+              <li>Leave the Title field empty and write any content.</li>
+              <li>Click Publish.</li>
+            </ol>
+          </dd>
+          <dt>Expected Result</dt><dd>A validation message appears and the story is not published.</dd>
+          <dt>Actual Result</dt><dd>The story is published with a blank title.</dd>
+          <dt>Status</dt><dd>Open: assigned to developer</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section">
+    <h3 class="title">Education</h3>
+    <div class="timeline">
+      <div class="item">
+        <span class="dot"></span>
+        <h4>Bachelor of Science in Computer Science</h4>
+        <p>Sorsogon State University – Bulan Campus</p>
+        <small>4th Year (Currently Enrolled)</small>
+      </div>
+      <div class="item">
+        <span class="dot"></span>
+        <h4>High School</h4>
+        <p>Bulan National High School, Bulan, Sorsogon</p>
+        <small>Graduated</small>
+      </div>
+      <div class="item">
+        <span class="dot"></span>
+        <h4>Elementary</h4>
+        <p>G. Del Pilar Elementary School</p>
+        <small>Graduated</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section alt">
+    <h3 class="title">Get In Touch</h3>
+    <p class="sub">I'm open to QA internship and entry-level opportunities.</p>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p>📧 <a href="mailto:nicole.binalla@sorsu.edu.ph">nicole.binalla@sorsu.edu.ph</a></p>
+        <p>📞 <a href="tel:+639671022017">0967 102 2017</a></p>
+        <p>📍 Bulan, Sorsogon, Philippines</p>
+      </div>
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Your name" required />
+        <input type="email" id="email" placeholder="Your email" required />
+        <textarea id="message" rows="4" placeholder="Your message" required></textarea>
+        <button type="submit" class="btn primary">Send Message</button>
+        <p class="form-msg" id="formMsg"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© <span id="year"></span> Nicole D. Binalla. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
